@@ -1,12 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Piedra Papel Tijera</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
     <!-- Cuando finalice el proyecto poner musica estilo
     juego retro -->
+    <header>
+        <h1>Bienvenido al Clásico Piedra Papel Tijera</h1>
+        <div class="pregunta">
+            <p>¿Estás listo para jugar?</p>
+            <div class="botones">
+            <button>Si</button>
+            <button>No</button>
+            </div>
+        </div>
+    </header>
+
+
+    <main>
+        <p class="instrucciones" id="instrucciones">El primero en llegar a 5 puntos es el ganador</p>
+   <div class="marcador">
+<p class="nombre nombre-jugador">Jugador</p>
+<p class="nombre nombre-rival">Rival</p>
+<p class="puntos">
+    <span id="puntos-usuario">0</span>
+    <span>-</span>
+    <span id="puntos-rival">0</span>
+</p>
+   </div>
+   <div class="elegir" id="elegir">
+    <h2>Elige una de las 3 opciones</h2> 
+    <div class="elecciones">
+        <button class="piedra">🪨</button>
+        <button class="papel">📋</button>
+        <button class="tijera">✂️</button>
+    </div>
+
+   </div>
+    </main>
+
+    <script src="main.js"></script>
 </body>
+
 </html>
